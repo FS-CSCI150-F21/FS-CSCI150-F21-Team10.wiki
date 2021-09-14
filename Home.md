@@ -1,2 +1,3 @@
-<h1> Welcome to the FS-CSCI150-F21-Team10 wiki! <h1> 
-<p> Rumii <p> 
+<h1> Rumii : FS-CSCI150-F21-Team10  <h1> 
+<h3> Introduction <h3>
+<hr> 
