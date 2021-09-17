@@ -3,6 +3,8 @@
 <h3> 1.1 Purpose <h3> 
 <h3> 1.2 Scope <h3> 
 <h3> 1.3 Definitions <h3>
+* Profile - House definition of bills, inhabitance, and financial obligations.
+* Questionnaire - Profile builder that will automatically generate needed tools for the client.
 
 <h2> 2. Description <h2> 
 <h3> 2.1 Components <h3> 
