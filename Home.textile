@@ -6,6 +6,8 @@
 
 <h2> 2. Description <h2> 
 <h3> 2.1 Components <h3> 
+There will be two main components that build Rumii. The client is the software that provides the
+Web service. The next component will be the database, server side, that will be tied to the client that could be accessed through a network. The two components will be communicating to each other by taking in data as well as grabbing and projecting information to the client from the database. This will be done through the clients user interface. The specifications and utilities used will be specified below. 
 <h3> 2.2 The Client <h3> 
 <h3> 2.3 The Database <h3> 
 
