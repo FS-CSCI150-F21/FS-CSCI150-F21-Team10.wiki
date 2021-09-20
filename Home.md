@@ -1,0 +1,83 @@
+<h1> Rumii : FS-CSCI150-F21-Team10  </h1> 
+<h2> <strong> 1. Introduction </strong> </h2> 
+
+<i> <b> 1.1 Purpose </b> </i>
+<p> 
+This program is a web based application that allows users to track their utilities bills or rental, then distribute them between multiple users who are staying under the same household proportionally. This wiki serves as a collection of information about the development of this web based application including the features, and the purpose of the application. The requirements described later in this wiki are used to develop the application more and rank the priorities on tasks during development.  
+</p>
+  
+<i> <b> 1.2 Scope </b> </i>
+<p>
+This web application is for anyone with roommates that share house bills with each other. This application tracks and distributes multiple bills between users of the same household. These bills would include whichever the user needs to manage including: rent, electricity, and internet as examples. Users would have to create profiles and then add each roommate to their household. A questionnaire would be asked to give a rough idea of which bills are needed for that house. For each type of bill the users would input the percentages of how much they pay each month and the bill due date. This application would then add each date onto your google calendar and set reminders for the bills. When one of the roommates pays their share of the bill, the application checks off and updates the payment as received. This will update and display the payment date for all other users in the group to view.</p>
+  
+<i> <b> 1.3 Definitions </b> </i>  
+<p> Profile - House definition of bills, inhabitance, and financial obligations. </p>
+<p> Questionnaire - Profile builder that will automatically generate needed tools for the client. </p>
+
+<h2> <strong> 2. Description </strong> </h2>
+
+<i> <b> 2.1 Components </b> </i> 
+<p>
+There will be two main components that build Rumii. The client is the software that provides the
+Web service. The next component will be the database, server side, that will be tied to the client that could be accessed through a network. The two components will be communicating to each other by taking in data as well as grabbing and projecting information to the client from the database. This will be done through the clients user interface. The specifications and utilities used will be specified below. 
+</p>
+
+<i> <b> 2.2 The Client </b> </i>  
+<p>
+The client will be a web application that communicates with the database once logged in to retrieve user specific preferences based on the questionnaire they filled when they create an account. These are the number of people live in that household, types of bills (e.g. PG&E, internet, rental, and others), reminder for bill payments. The client can update their info and edit the information on the household. 
+</p>
+
+<i> <b>  2.3 The Database </b> </i>  
+<p>
+The database will be made containing the different bills. If in a house, bills for water, gas,
+garbage, electricity, and gardening. If in an apartment, bills for gas, parking spaces, and electricity. The database will save the bill configuration for the house/apartment based off of the questionnaire given in profile building. It will also save the home’s profile for inhabitants and be able to work with some API’s to send reminders, and request payments. 
+</p>
+
+<h2> <strong> 3. Requirements </strong> </h2>
+
+<i> <b> 3.1 UI Requirements </b> </i>  
+
+<i> <b> 3.2 Functional Requirements </b> </i>
+
+* <p> ID: FR1 
+<b> Questionnaire </b>  
+<small>  Description: The questionnaire will be the initial user input that gathers the data
+to place in the database for further functionality </small> 
+</p>
+
+* <p> ID: FR2 
+<b> User Profile </b>
+<small> Description: </small>  
+</p> 
+
+* <p> ID: FR3
+<b> User Sign-In Through Google API </b> 
+<small Description: </small> 
+</p>
+
+* <p> ID: FR4
+<b> Bill Distribution </b> 
+<small Description: </small> 
+</p>
+
+* <p> ID: FR5
+<b> Google Calendar </b> 
+<small Description: </small> 
+</p>
+
+* <p> ID: FR6
+<b> Processing / Confirming Payments </b> 
+<small Description: </small> 
+</p>
+
+* <p> ID: FR7
+<b> Features </b> 
+<small> Description: </small> 
+</p>
+
+<h2> <strong> 4. Prioritization </strong> </h2>
+<h2> <strong> 5. Diagrams </strong> </h2>
+
+
+
+
