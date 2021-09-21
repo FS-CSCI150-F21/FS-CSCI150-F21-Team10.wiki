@@ -11,6 +11,8 @@ This program is a web based application that allows users to track their utiliti
 This web application is for anyone with roommates that share house bills with each other. This application tracks and distributes multiple bills between users of the same household. These bills would include whichever the user needs to manage including: rent, electricity, and internet as examples. Users would have to create profiles and then add each roommate to their household. A questionnaire would be asked to give a rough idea of which bills are needed for that house. For each type of bill the users would input the percentages of how much they pay each month and the bill due date. This application would then add each date onto your google calendar and set reminders for the bills. When one of the roommates pays their share of the bill, the application checks off and updates the payment as received. This will update and display the payment date for all other users in the group to view.</p>
   
 <i> <b> 1.3 Definitions </b> </i>  
+<p>User - Someone who can create a household by filling out a questionnaire and then adding other users who are using the service to be reminded to pay. </p>
+<p>Household - Users that are in the same group and share bills through our services. </p>
 <p> Profile - House definition of bills, inhabitance, and financial obligations. </p>
 <p> Questionnaire - Profile builder that will automatically generate needed tools for the client. </p>
 
