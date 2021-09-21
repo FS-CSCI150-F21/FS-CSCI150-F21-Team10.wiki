@@ -56,22 +56,22 @@ to place in the database for further functionality </small>
 
 * <p> ID: FR3
 <b> User Sign-In Through Google API </b> 
-<small Description: </small> 
+<small> Description: </small> 
 </p>
 
 * <p> ID: FR4
 <b> Bill Distribution </b> 
-<small Description: </small> 
+<small> Description: </small> 
 </p>
 
 * <p> ID: FR5
 <b> Google Calendar </b> 
-<small Description: </small> 
+<small> Description: </small> 
 </p>
 
 * <p> ID: FR6
 <b> Processing / Confirming Payments </b> 
-<small Description: </small> 
+<small> Description: </small> 
 </p>
 
 * <p> ID: FR7
