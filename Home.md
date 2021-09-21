@@ -1,4 +1,4 @@
-<h1> Rumii : FS-CSCI150-F21-Team10  </h1> 
+<h1> Rumii : FS-CSCI150-F21-Team10  </h1> <hr>
 <h2> <strong> 1. Introduction </strong> </h2> 
 
 <i> <b> 1.1 Purpose </b> </i>
@@ -14,7 +14,7 @@ This web application is for anyone with roommates that share house bills with ea
 <p> Profile - House definition of bills, inhabitance, and financial obligations. </p>
 <p> Questionnaire - Profile builder that will automatically generate needed tools for the client. </p>
 
-<h2> <strong> 2. Description </strong> </h2>
+<hr> <h2> <strong> 2. Description </strong> </h2>
 
 <i> <b> 2.1 Components </b> </i> 
 <p>
@@ -33,9 +33,13 @@ The database will be made containing the different bills. If in a house, bills f
 garbage, electricity, and gardening. If in an apartment, bills for gas, parking spaces, and electricity. The database will save the bill configuration for the house/apartment based off of the questionnaire given in profile building. It will also save the home’s profile for inhabitants and be able to work with some API’s to send reminders, and request payments. 
 </p>
 
-<h2> <strong> 3. Requirements </strong> </h2>
+<hr> <h2> <strong> 3. Requirements </strong> </h2>
 
 <i> <b> 3.1 UI Requirements </b> </i>  
+<small> UI Requirements: Login / Create account page, Questionnaire page, Dashboard, User Profile, Group page, Bill Creation Page etc. 
+
+Login / Create account through Google API
+Assuming the user is on the create account page, they will fill out a mandatory questionnaire that will help create their personalized profile and dashboard. Once the user profile is created, they will be redirected to their dashboard where they can create bills and invite household members. Household members will be able to create and share bills in the Bill Creation page and view them in their Group page. These pages will utilize the Google's calendar API to set bill reminders for each household member. </small> 
 
 <i> <b> 3.2 Functional Requirements </b> </i>
 
@@ -75,8 +79,8 @@ to place in the database for further functionality </small>
 <small> Description: </small> 
 </p>
 
-<h2> <strong> 4. Prioritization </strong> </h2>
-<h2> <strong> 5. Diagrams </strong> </h2>
+<hr> <h2> <strong> 4. Prioritization </strong> </h2> 
+<hr> <h2> <strong> 5. Diagrams </strong> </h2> 
 
 
 
