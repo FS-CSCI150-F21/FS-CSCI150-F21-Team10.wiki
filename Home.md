@@ -82,6 +82,20 @@ to place in the database for further functionality </small>
 </p>
 
 <hr> <h2> <strong> 4. Prioritization </strong> </h2> 
+<p>
+The order of priority for Rumii starts with the layout for the web page including wireframes and the prototypes of the login page, questionnaire, and also the home page. The database for details about users and types of expenses and bills will be stored should also be developed at the same time.
+
+The next item in the priorities list for Rumii should be setting up the login authentication for users to create a profile or login through Google API. Then, create a route that links the database to the frontend. 
+
+The next item in the priority list is a function to process and confirm payments with Paypal API. The user knows whether a transaction/payment is made successfully or not.
+
+Next in the list is to create a function that allows the users to set if a bill or expense is recurring or one-time only. In addition, we are also using Google Calendar API to allow users to check the bills and expenses on the date to be paid in a calendar-like format. 
+
+Next item in the priority list is bill distribution between users under the same household. A calculator-like system needs to be created to split bills between roommates.  
+
+Last item on the priority list is the reminder to pay outstanding bills for users. The Google Calendar API needs to send out reminders to users that have outstanding bills.
+
+</p>
 <hr> <h2> <strong> 5. Diagrams </strong> </h2> 
 
 
