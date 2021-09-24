@@ -130,6 +130,43 @@ to place in the database for further functionality </small>
 </p>
 
 <hr> <h2> <strong> 4. Prioritization </strong> </h2> 
+<table>
+  <tr>
+    <th> Week of </th>
+    <th> Back-End </th>
+    <th> Front-End </th>
+  </tr>
+
+  <tr>
+    <td>9/26</td>
+    <td> *Setup database class with functions for the front-end (Sort different types of expenses) *Find a database to use (MySQL) </td>'
+    <td>*Wireframe, (Login, Questionnaire, Home Page) *Get approval from everyone  </td>
+  </tr>
+
+  <tr>
+  </tr>
+
+  <tr>
+  </tr>
+
+  <tr>
+  </tr>
+
+  <tr>
+  </tr>
+
+  <tr>
+  </tr>
+
+  <tr>
+  </tr>
+
+  <tr>
+  </tr>
+
+  <tr>
+  </tr>
+
 <p>
 The order of priority for Rumii starts with the layout for the web page including wireframes and the prototypes of the login page, questionnaire, and also the home page. The database for details about users and types of expenses and bills will be stored should also be developed at the same time.
 
