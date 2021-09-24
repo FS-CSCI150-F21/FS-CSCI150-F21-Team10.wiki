@@ -47,6 +47,7 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 * <p><i>Rationale</i>: Registers the user to be able to use the service and features within Rumii.</p>
 
 * <p><i>Dependency</i>: N/A </p>
+![](https://cdn.discordapp.com/attachments/885674266274693167/890688896696975370/Screen_Shot_2021-09-23_at_12.59.32_PM.png)
 </p>
 
 <p><b>ID: UIR2 Questionnaire</b>
@@ -56,7 +57,6 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 * <p><i>Rationale</i>: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
 
 * <p><i>Dependency</i>: UIR1</p>
-
 </p>
 
 <p><b>ID: UIR3 Dashboard/Homepage</b>
