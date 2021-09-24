@@ -57,6 +57,7 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 * <p><i>Rationale</i>: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
 
 * <p><i>Dependency</i>: UIR1</p>
+![](https://cdn.discordapp.com/attachments/885674266274693167/890698297159843840/Screen_Shot_2021-09-23_at_1.36.55_PM.png)
 </p>
 
 <p><b>ID: UIR3 Dashboard/Homepage</b>
