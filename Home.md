@@ -130,6 +130,7 @@ to place in the database for further functionality </small>
 </p>
 
 <hr> <h2> <strong> 4. Prioritization </strong> </h2> 
+<p>
 <table>
   <tr>
     <th> Week of </th>
@@ -139,8 +140,8 @@ to place in the database for further functionality </small>
 
   <tr>
     <td>9/26</td>
-    <td> *Setup database class with functions for the front-end (Sort different types of expenses) *Find a database to use (MySQL) </td>'
-    <td>*Wireframe, (Login, Questionnaire, Home Page) *Get approval from everyone  </td>
+    <td> Setup database class with functions for the front-end (Sort different types of expenses) <br>Find a database to use (MySQL) </td>'
+    <td>Wireframe, (Login, Questionnaire, Home Page) <br>Get approval from everyone  </td>
   </tr>
 
   <tr>
@@ -167,7 +168,7 @@ to place in the database for further functionality </small>
   <tr>
   </tr>
 
-<p>
+
 The order of priority for Rumii starts with the layout for the web page including wireframes and the prototypes of the login page, questionnaire, and also the home page. The database for details about users and types of expenses and bills will be stored should also be developed at the same time.
 
 The next item in the priorities list for Rumii should be setting up the login authentication for users to create a profile or login through Google API. Then, create a route that links the database to the frontend. 
