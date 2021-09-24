@@ -183,6 +183,8 @@ Last item on the priority list is the reminder to pay outstanding bills for user
 </p>
 <hr> <h2> <strong> 5. Diagrams </strong> </h2> 
 
+![](https://cdn.discordapp.com/attachments/885674266274693165/890758724782809118/CSCI_150__Class_Diagram_.png)
+
 
 
 
