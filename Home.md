@@ -140,32 +140,60 @@ to place in the database for further functionality </small>
 
   <tr>
     <td>9/26</td>
-    <td> Setup database class with functions for the front-end (Sort different types of expenses) <br>Find a database to use (MySQL) </td>'
-    <td>Wireframe, (Login, Questionnaire, Home Page) <br>Get approval from everyone  </td>
+    <td> -Setup database class with functions for the front-end (Sort different types of expenses)
+<br>-Find a database to use (MySQL) </td>
+    <td>  Make layout for: <br>-The web page including wireframes and the prototypes of the login page Wireframe <br>-Questionnaire<br>-Home Page<br>
+Then get approval from everyone </td>
   </tr>
 
   <tr>
+     <td>10/3</td>
+     <td>Create a route that links the database to the frontend </td>
+     <td>Set up login authentication for users to create a profile or login through Google API </td>
   </tr>
 
   <tr>
+     <td>10/10</td>
+     <td>-Make a function to process and confirm payments with Paypal API <br>-The user knows whether a transaction/payment is made successfully or not via notification</td>
+     <td> Create a PayPal linking UI and notification if transaction is successful or not</td>
+  </tr>
+     
+
+  <tr>
+     <td>10/17</td>
+     <td>-Make a function that allows the users to set if a bill or expense is recurring or one-time only<br>-Also use Google Calendar API to allow users to check the bills and expenses on the date to be paid in a calendar-like format</td>
+     <td></td>
   </tr>
 
   <tr>
+     <td>10/24</td>
+     <td>Calculator-like system needs to be created to split bills between roommates</td>
+     <td>Bill distribution between users under the same household</td>
+    
   </tr>
 
   <tr>
+     <td>10/31</td>
+     <td>Google Calendar API needs to send out reminders to users that have outstanding bills</td>
+     <td>Reminder to pay outstanding bills for users</td>
   </tr>
 
   <tr>
+     <td>11/7</td>
+     <td></td>
+     <td></td>
   </tr>
 
   <tr>
+     <td>11/14</td>
+     <td></td>
+     <td></td>
   </tr>
 
   <tr>
-  </tr>
-
-  <tr>
+     <td>11/21</td>
+     <td></td>
+     <td></td>
   </tr>
 
 
