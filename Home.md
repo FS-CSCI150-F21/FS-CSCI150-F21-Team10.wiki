@@ -40,9 +40,9 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 <b> <i> 3.1 UI Requirements </i> </b>  
 <p> UI Requirements: Login / Create account page, Questionnaire page, Dashboard, User Profile page. </p>
  
-<p><b> ID: UIR1 Login </b> 
+<p><b> ID: UIR1 Login / Create account </b> 
 
-* <p> <i>Description</i>: The user is prompted with a login page where they can put login information such as first name, last name, email, and passcode and also could login in through Google. This will be stored in the database.<small> </p>
+* <p> <i>Description</i>: The user is prompted with a signup page where they can submit login information such as first name, last name, email, and passcode and also could login in through Google. This will be stored in the database.<small> </p>
 
 * <p><i>Rationale</i>: Registers the user to be able to use the service and features within Rumii.</p>
 
