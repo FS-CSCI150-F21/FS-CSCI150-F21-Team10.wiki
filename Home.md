@@ -130,7 +130,7 @@ to place in the database for further functionality </small>
 </p>
 
 <hr> <h2> <strong> 4. Prioritization </strong> </h2> 
-<p>
+
 <table>
   <tr>
     <th> Week of </th>
@@ -170,7 +170,6 @@ to place in the database for further functionality </small>
 
 
 
-</p>
 <hr> <h2> <strong> 5. Diagrams </strong> </h2> 
 
 ![](https://cdn.discordapp.com/attachments/885674266274693165/890758724782809118/CSCI_150__Class_Diagram_.png)
