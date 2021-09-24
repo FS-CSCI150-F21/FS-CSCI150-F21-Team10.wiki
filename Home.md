@@ -92,7 +92,7 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
  <p> <b> ID: FR2 </b> </p> 
 <b> User Profile Database </b>
 
-* <i> Description </i>: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords. <
+* <i> Description </i>: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords.
 
 * <i>Dependencies </i>: My SQL Server   
 
