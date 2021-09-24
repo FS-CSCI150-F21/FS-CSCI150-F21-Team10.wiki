@@ -38,10 +38,39 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 <hr> <h2> <strong> 3. Requirements </strong> </h2>
 
 <i> <b> 3.1 UI Requirements </b> </i>  
-<small> UI Requirements: Login / Create account page, Questionnaire page, Dashboard, User Profile, Group page, Bill Creation Page etc. 
+<p>UI Requirements: Login / Create account page, Questionnaire page, Dashboard, User Profile page.</p>
+*<p><b>ID: UIR1 Login</b>
+<small>
+<p>Description: The user is prompted with a login page where they can put login information such as first name, last name, email, and passcode and also could login in through Google. This will be stored in the database.</p>
+<p>Rationale: Registers the user to be able to use the service and features within Rumii.</p>
+<p>Dependency: N/A </p>
+</small>
+</p>
 
-Login / Create account through Google API
-Assuming the user is on the create account page, they will fill out a mandatory questionnaire that will help create their personalized profile and dashboard. Once the user profile is created, they will be redirected to their dashboard where they can create bills and invite household members. Household members will be able to create and share bills in the Bill Creation page and view them in their Group page. These pages will utilize the Google's calendar API to set bill reminders for each household member. </small> 
+* <p><b>ID: UIR2 Questionnaire</b>
+<small>
+<p>Description: Here the user will answer a group of questions to automatically create a profile for the home. The questions range from rental price, number of people in the home,  and expected utilities.</p>
+<p>Rationale: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
+<p>Dependency: UIR1</p>
+</small>
+</p>
+
+* <p><b>ID: UIR3 Dashboard/Homepage</b>
+<small>
+<p>Description: This is the main page that displays the bills/expenses, household members, Google Calendar, and transaction log.</p>
+<p>Rationale: Users can view and access different functions of this webpage. </p>
+<p>Dependancy:UIR1,UIR2 </p>
+</small>
+</p>	
+
+	
+* <p><b>ID: UIR4 Profile Page</b>
+<small>
+<p>Description: Given that the user is registered on the website, a user can view their user profile page if they are logged in. It contains their name, questionnaire that the user filled during account registration, and also an option to change / link payment methods with Paypal.</p>
+<p>Rationale: For the user to view their account and edit the questionnaire. </p>
+<p>Dependency:UIR3</p>
+</small>
+</p>
 
 <i> <b> 3.2 Functional Requirements </b> </i>
 
