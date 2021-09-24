@@ -37,97 +37,120 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 
 <hr> <h2> <strong> 3. Requirements </strong> </h2>
 
-<i> <b> 3.1 UI Requirements </b> </i>  
-<p>UI Requirements: Login / Create account page, Questionnaire page, Dashboard, User Profile page.</p>
-*<p><b>ID: UIR1 Login</b>
-<small>
-<p>Description: The user is prompted with a login page where they can put login information such as first name, last name, email, and passcode and also could login in through Google. This will be stored in the database.</p>
-<p>Rationale: Registers the user to be able to use the service and features within Rumii.</p>
-<p>Dependency: N/A </p>
-</small>
+<b> <i> 3.1 UI Requirements </i> </b>  
+<p> UI Requirements: Login / Create account page, Questionnaire page, Dashboard, User Profile page. </p>
+ 
+<p><b> ID: UIR1 Login </b> 
+
+* <p> <i>Description</i>: The user is prompted with a login page where they can put login information such as first name, last name, email, and passcode and also could login in through Google. This will be stored in the database.<small> </p>
+
+* <p><i>Rationale</i>: Registers the user to be able to use the service and features within Rumii.</p>
+
+* <p><i>Dependency</i>: N/A </p>
 </p>
 
-* <p><b>ID: UIR2 Questionnaire</b>
-<small>
-<p>Description: Here the user will answer a group of questions to automatically create a profile for the home. The questions range from rental price, number of people in the home,  and expected utilities.</p>
-<p>Rationale: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
-<p>Dependency: UIR1</p>
-</small>
+<p><b>ID: UIR2 Questionnaire</b>
+
+* <p><i>Description</i>: Here the user will answer a group of questions to automatically create a profile for the home. The questions range from rental price, number of people in the home,  and expected utilities.</p>
+
+* <p><i>Rationale</i>: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
+
+* <p><i>Dependency</i>: UIR1</p>
+
 </p>
 
-* <p><b>ID: UIR3 Dashboard/Homepage</b>
-<small>
-<p>Description: This is the main page that displays the bills/expenses, household members, Google Calendar, and transaction log.</p>
-<p>Rationale: Users can view and access different functions of this webpage. </p>
-<p>Dependancy:UIR1,UIR2 </p>
-</small>
+<p><b>ID: UIR3 Dashboard/Homepage</b>
+
+* <p><i>Description</i>: This is the main page that displays the bills/expenses, household members, Google Calendar, and transaction log.</p>
+
+* <p><i>Rationale</i>: Users can view and access different functions of this webpage. </p>
+
+* <p><i>Dependancy</i>: UIR1,UIR2 </p>
+
 </p>	
 
 	
-* <p><b>ID: UIR4 Profile Page</b>
-<small>
-<p>Description: Given that the user is registered on the website, a user can view their user profile page if they are logged in. It contains their name, questionnaire that the user filled during account registration, and also an option to change / link payment methods with Paypal.</p>
-<p>Rationale: For the user to view their account and edit the questionnaire. </p>
-<p>Dependency:UIR3</p>
-</small>
+<p><b>ID: UIR4 Profile Page</b>
+
+* <p><i>Description</i>: Given that the user is registered on the website, a user can view their user profile page if they are logged in. It contains their name, questionnaire that the user filled during account registration, and also an option to change / link payment methods with Paypal.</p>
+
+* <p><i>Rationale</i>: For the user to view their account and edit the questionnaire. </p>
+
+* <p><i>Dependency</i>: UIR3</p>
+
 </p>
 
 <i> <b> 3.2 Functional Requirements </b> </i>
 
-* <p> ID: FR1 
+<p><b> ID: FR1 </b></p>
+ 
 <b> Household Database </b>  
-<small> Description: The database stores all of the data used in the questionnaire. This data will include household size, number of rooms or utilities that are to be billed for. Including differentiating between housing styles (I.E. apartments, houses, condominiums, etc.) </small> 
-<small> Dependencies: My SQL Server </small>
-</p>
+* <i> Description </i>: The database stores all of the data used in the questionnaire. This data will include household size, number of rooms or utilities that are to be billed for. Including differentiating between housing styles (I.E. apartments, houses, condominiums, etc.) </small> 
+* <p><i> Dependencies</i>: My SQL Server </p>
 
-* <p> ID: FR2 
+
+ <p> <b> ID: FR2 </b> </p> 
 <b> User Profile Database </b>
-<small> Description: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords. </small>  
-<small>Dependencies: My SQL Server </small>  
-</p> 
 
-* <p> ID: FR3
+* <i> Description </i>: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords. <
+
+* <i>Dependencies </i>: My SQL Server   
+
+
+<p><b> ID: FR3 </b></p>
 <b> User Profile </b> 
-<small> Description: The user profile will give the user access to the database which contains information like their household, bills, and payment information. </small>
-<small> Dependencies: FR2 </small>
-</p>
 
-* <p> ID: FR4
+* <i> Description </i>: The user profile will give the user access to the database which contains information like their household, bills, and payment information. 
+* <i> Dependencies</i>: FR2 
+
+
+<p><b> ID: FR4 </b></p>
 <b> User Sign-in Through Google API </b> 
-<small> Description: Creates a user profile through Google accounts API and will give Rumii access to the users Google Calendar. </small>
-<small> Dependencies: FR2 </small>
-</p>
 
-* <p> ID: FR5
+* <i> Description </i>: Creates a user profile through Google accounts API and will give Rumii access to the users Google Calendar. </small>
+
+* <i> Dependencies </i>: FR2 
+
+
+<p><b> ID: FR5 </b></p>
 <b> Questionnaire </b> 
-<small> Description: The questionnaire will be the initial user input that gathers the data
+
+* <i> Description </i> : The questionnaire will be the initial user input that gathers the data
 to place in the database for further functionality </small> 
-<small>Dependencies: FR1 </small>
-</p>
 
-* <p> ID: FR6
+* <i> Dependencies </i>: FR1 
+
+
+<p><b> ID: FR6 </b></p>
 <b> Bill Distribution </b> 
-<small> Description: Splits each of the bills the household has by user defined percentages for each roommate. </small> 
-<small> Dependencies: FR1, FR2 </small>
-</p>
 
-* <p> ID: FR7
+* <i> Description </i>: Splits each of the bills the household has by user defined percentages for each roommate. </small> 
+
+* <i> Dependencies</i>: FR1, FR2 </small>
+
+
+<p><b> ID: FR7 </b></p>
 <b> Google Calendar </b> 
-<small> Description: Using the Google Calendar API in order to gain access and create a   google calendar with the other roommates in order to sync up bill dates </small> 
-<small> Dependencies: FR3, FR4 </small>
-</p>
 
-* <p> ID: FR8
+* <i> Description </i>: Using the Google Calendar API in order to gain access and create a   google calendar with the other roommates in order to sync up bill dates  
+
+* <i>Dependencies</i>: FR3, FR4 
+
+ <p><b> ID: FR8 </b></p>
 <b> Processing and Confirming Payments </b> 
-<small> Description: Payments for bills through the Paypal API and confirming that the roommate has paid this bill to check it off the list for everyone to see. </small> 
-<small> Dependencies: FR2, FR3 </small>
-</p>
 
-* <p> ID: FR9
+* <i>Description</i>: Payments for bills through the Paypal API and confirming that the roommate has paid this bill to check it off the list for everyone to see. </small> 
+
+* <i>Dependencies</i>: FR2, FR3
+
+
+<p><b> ID: FR9 </b></p>
 <b> Sign-up Page  </b> 
-<small> Description: The landing page after hitting the “Sign-up” button. This will request user input for first and last names, email address, and an account password. </small> 
-<small> Dependencies: FR2 </small>
-</p>
+
+* <i> Description </i>: The landing page after hitting the “Sign-up” button. This will request user input for first and last names, email address, and an account password.  
+
+* <i> Dependencies </i>: FR2
+
 
 <hr> <h2> <strong> 4. Prioritization </strong> </h2> 
 
