@@ -66,7 +66,7 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 * <p><i>Rationale</i>: Users can view and access different functions of this webpage. </p>
 
 * <p><i>Dependancy</i>: UIR1,UIR2 </p>
-
+![](https://cdn.discordapp.com/attachments/885674266274693167/890466799898992640/home.PNG)
 </p>	
 
 	
