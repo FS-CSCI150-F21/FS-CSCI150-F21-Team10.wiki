@@ -46,39 +46,58 @@ Assuming the user is on the create account page, they will fill out a mandatory 
 <i> <b> 3.2 Functional Requirements </b> </i>
 
 * <p> ID: FR1 
-<b> Questionnaire </b>  
-<small>  Description: The questionnaire will be the initial user input that gathers the data
-to place in the database for further functionality </small> 
+<b> Household Database </b>  
+<small> Description: The database stores all of the data used in the questionnaire. This data will include household size, number of rooms or utilities that are to be billed for. Including differentiating between housing styles (I.E. apartments, houses, condominiums, etc.) </small> 
+<small> Dependencies: My SQL Server </small>
 </p>
 
 * <p> ID: FR2 
-<b> User Profile </b>
-<small> Description: </small>  
+<b> User Profile Database </b>
+<small> Description: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords. </small>  
+<small>Dependencies: My SQL Server </small>  
 </p> 
 
 * <p> ID: FR3
-<b> User Sign-In Through Google API </b> 
-<small> Description: </small> 
+<b> User Profile </b> 
+<small> Description: The user profile will give the user access to the database which contains information like their household, bills, and payment information. </small>
+<small> Dependencies: FR2 </small>
 </p>
 
 * <p> ID: FR4
-<b> Bill Distribution </b> 
-<small> Description: </small> 
+<b> User Sign-in Through Google API </b> 
+<small> Description: Creates a user profile through Google accounts API and will give Rumii access to the users Google Calendar. </small>
+<small> Dependencies: FR2 </small>
 </p>
 
 * <p> ID: FR5
-<b> Google Calendar </b> 
-<small> Description: </small> 
+<b> Questionnaire </b> 
+<small> Description: The questionnaire will be the initial user input that gathers the data
+to place in the database for further functionality </small> 
+<small>Dependencies: FR1 </small>
 </p>
 
 * <p> ID: FR6
-<b> Processing / Confirming Payments </b> 
-<small> Description: </small> 
+<b> Bill Distribution </b> 
+<small> Description: Splits each of the bills the household has by user defined percentages for each roommate. </small> 
+<small> Dependencies: FR1, FR2 </small>
 </p>
 
 * <p> ID: FR7
-<b> Features </b> 
-<small> Description: </small> 
+<b> Google Calendar </b> 
+<small> Description: Using the Google Calendar API in order to gain access and create a   google calendar with the other roommates in order to sync up bill dates </small> 
+<small> Dependencies: FR3, FR4 </small>
+</p>
+
+* <p> ID: FR8
+<b> Processing and Confirming Payments </b> 
+<small> Description: Payments for bills through the Paypal API and confirming that the roommate has paid this bill to check it off the list for everyone to see. </small> 
+<small> Dependencies: FR2, FR3 </small>
+</p>
+
+* <p> ID: FR9
+<b> Sign-up Page  </b> 
+<small> Description: The landing page after hitting the “Sign-up” button. This will request user input for first and last names, email address, and an account password. </small> 
+<small> Dependencies: FR2 </small>
 </p>
 
 <hr> <h2> <strong> 4. Prioritization </strong> </h2> 
