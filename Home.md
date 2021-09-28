@@ -152,6 +152,29 @@ to place in the database for further functionality </small>
 
 * <i> Dependencies </i>: FR2
 
+<i> <b> 3.3 Non-Functional Requirements </b> </i>
+
+<p><b> ID: NFR1 </b></p> 
+<b> Responsive Web Design </b>
+
+* <i> Description </i>: The layout of a web page should be different and compact when the size of windows has increased of decreased. 
+
+* <i> Rationale </i>: The size of windows would be resized, so responsiveness of the web page should be carefully designed to show all necessary functions and information of the web page regardless of the size of windows. 
+
+<p><b> ID: NFR2 </b></p> 
+<b> Account Security </b> 
+
+* <i> Description </i>: Passwords and accounts must be validated through Google API to work efficiently with Rumii.
+
+* <i> Rationale </i>: If the account is not valid Rummi will not be able to connect to its API as well as create an account.
+
+<p><b> ID: NFR 3 </b></p> 
+<b> Network/Database connectivity </b> 
+
+* <i> Description </i>: Creating a pipeline/route that connects the UI to the database.
+
+* <i> Rationale </i>:  If there is no efficient connection between the two there is no way to store user data as well as be able to process the backend code from the UI.
+
 
 <hr> <h2> <strong> 4. Prioritization </strong> </h2> 
 
