@@ -3,7 +3,7 @@
 
 <i> <b> 1.1 Purpose </b> </i>
 <p> 
-This program is a web based application that allows users to track their utilities bills or rental, then distribute them proportionally between multiple users who are staying under the same household. This wiki serves as a collection of information about the development of this web based application including the features and the purpose of the application. The requirements described later in this wiki are used to further develop the application more and rank task priorities during development.  
+This program is a web based application that allows users to track their utilities bills and rent, then distribute them proportionally between multiple users who are staying under the same household. This wiki serves as a collection of information about the development of this web based application including the features and the purpose of the application. The requirements described later in this wiki are used to further develop the application more and rank task priorities during development.  
 </p>
   
 <i> <b> 1.2 Scope </b> </i>
