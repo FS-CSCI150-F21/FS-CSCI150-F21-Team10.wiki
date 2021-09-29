@@ -31,8 +31,7 @@ The client will be a web application that communicates with the database once lo
 
 <i> <b>  2.3 The Database </b> </i>  
 <p>
-The database will be made containing the different bills. If in a house, bills for water, gas,
-garbage, electricity, and gardening. If in an apartment, bills for gas, parking spaces, and electricity. The database will save the bill configuration for the house/apartment based off of the questionnaire given in profile building. It will also save the home’s profile for inhabitants and be able to work with some API’s to send reminders, and request payments. 
+The database will be made containing different bills. The database will save the bill configuration for the house or apartment based off of the questionnaire given in profile building. It will also save the home’s profile for inhabitants and be able to work with some API’s to send reminders and request payments. 
 </p>
 
 <hr> <h2> <strong> 3. Requirements </strong> </h2>
