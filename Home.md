@@ -157,7 +157,7 @@ to place in the database for further functionality </small>
 <p><b> ID: NFR1 </b></p> 
 <b> Responsive Web Design </b>
 
-* <i> Description </i>: The layout of a web page should be different and compact when the size of windows has increased of decreased. 
+* <i> Description </i>: The layout of a web page should be different and compact when the size of windows has increased or decreased. 
 
 * <i> Rationale </i>: The size of windows would be resized, so responsiveness of the web page should be carefully designed to show all necessary functions and information of the web page regardless of the size of windows. 
 
