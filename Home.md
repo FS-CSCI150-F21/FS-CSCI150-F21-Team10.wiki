@@ -86,7 +86,7 @@ garbage, electricity, and gardening. If in an apartment, bills for gas, parking 
 <p><b> ID: FR1 </b></p>
  
 <b> Household Database </b>  
-* <i> Description </i>: The database stores all of the data used in the questionnaire. This data will include household size, number of rooms or utilities that are to be billed for. Including differentiating between housing styles (I.E. apartments, houses, condominiums, etc.) </small> 
+* <i> Description </i>: The database stores all of the data used in the questionnaire. This data will include household size, number of rooms, or utilities that are to be billed for. Including differentiating between housing styles (I.E. apartments, houses, condominiums, etc.) </small> 
 * <p><i> Dependencies</i>: My SQL Server </p>
 
 
