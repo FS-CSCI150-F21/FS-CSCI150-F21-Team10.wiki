@@ -247,7 +247,7 @@ Then get approval from everyone </td>
 
 <hr> <h2> <strong> 5. Diagrams </strong> </h2> 
 
-<p><b> 1. Use Case Diagram </b></p> 
+<p><b> 5.1 Use Case Diagram </b></p> 
 
 ![](https://cdn.discordapp.com/attachments/885674266274693165/890758724782809118/CSCI_150__Class_Diagram_.png)
 
