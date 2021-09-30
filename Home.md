@@ -14,7 +14,7 @@ This web application is for anyone with roommates that share house bills with ea
 <p>User - Someone who can create a household by filling out a questionnaire and then adding other users who are using the service to be reminded to pay. </p>
 <p>Household - Users that are in the same group and share bills through our services. </p>
 <p> Profile - House definition of bills, inhabitance, and financial obligations. </p>
-<p> Questionnaire - Profile builder that will automatically generate needed tools for the client. </p>
+<p> Questionnaire - Profile builder that will automatically generate needed tools for the client and give the user a preset list of bills for their household </p>
 
 <hr> <h2> <strong> 2. Description </strong> </h2>
 
@@ -134,7 +134,7 @@ to place in the database for further functionality </small>
 
 * <i> Description </i>: Using the Google Calendar API in order to gain access and create a   google calendar with the other roommates in order to sync up bill dates  
 
-* <i>Dependencies</i>: FR3, FR4 
+* <i>Dependencies</i>: FR3, FR4, FR5
 
  <p><b> ID: FR8 </b></p>
 <b> Processing and Confirming Payments </b> 
@@ -246,6 +246,8 @@ Then get approval from everyone </td>
 
 
 <hr> <h2> <strong> 5. Diagrams </strong> </h2> 
+
+<p><b> 1. Use Case Diagram </b></p> 
 
 ![](https://cdn.discordapp.com/attachments/885674266274693165/890758724782809118/CSCI_150__Class_Diagram_.png)
 
