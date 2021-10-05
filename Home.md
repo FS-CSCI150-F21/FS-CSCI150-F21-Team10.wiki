@@ -77,6 +77,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: For the user to view their account and edit the questionnaire. </p>
 
 * <p><i>Dependency</i>: UIR3</p>
+![ProfilePage](https://media.discordapp.net/attachments/885674266274693167/894762995694051378/Screen_Shot_2021-10-04_at_6.48.08_PM.png?width=1238&height=676)
 
 </p>
 
