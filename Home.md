@@ -87,7 +87,7 @@ The database will be made containing different bills. The database will save the
  
 <b> Household Database </b>  
 * <i> Description </i>: The database stores all of the data from the questionnaire. This data will include household size, number of rooms, and utilities that are to be billed for. This also includes a differentiation between housing types (I.E. apartments, houses, condominiums, etc.). </small> 
-* <p><i> Dependencies</i>: NoSQL Server </p>
+* <p><i> Dependencies</i>: Firebase Server </p>
 
 
  <p> <b> ID: FR2 </b> </p> 
@@ -95,7 +95,7 @@ The database will be made containing different bills. The database will save the
 
 * <i> Description </i>: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords.
 
-* <i>Dependencies </i>: NoSQL Server   
+* <i>Dependencies </i>: Firebase Server   
 
 
 <p><b> ID: FR3 </b></p>
