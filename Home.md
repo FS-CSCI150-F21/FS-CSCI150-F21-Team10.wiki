@@ -86,7 +86,7 @@ The database will be made containing different bills. The database will save the
 <p><b> ID: FR1 </b></p>
  
 <b> Household Database </b>  
-* <i> Description </i>: The database stores all of the data from the questionnaire. This data will include household size, number of rooms, and utilities that are to be billed for. This also includes a differentiation between housing types (I.E. apartments, houses, condominiums, etc.). </small> 
+* <i> Description </i>: The database stores all of the data from the questionnaire. This data will include household size, type, number of rooms, and utilities that are to be billed for. It will also include a sub-set of data on each rummi, such as email adress and the percentage they pay towards different bills and if they have the household moderator role or the rumii role. 
 * <p><i> Dependencies</i>: Firebase Server </p>
 
 
@@ -117,7 +117,7 @@ The database will be made containing different bills. The database will save the
 <b> Questionnaire </b> 
 
 * <i> Description </i> : The questionnaire will be the initial user input that gathers the data
-to place in the database for further functionality </small> 
+to place in the database for further functionality, and also give the user a moderator role over the household </small> 
 
 * <i> Dependencies </i>: FR1 
 
