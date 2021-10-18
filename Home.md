@@ -195,52 +195,52 @@ Then get approval from everyone </td>
 
   <tr>
      <td>10/3</td>
-     <td>Create a route that links the database to the frontend </td>
-     <td>Set up login authentication for users to create a profile or login through Google API </td>
+     <td>Card Sorting activity (Categorize and Standardize Cards)</td>
+     <td>Card Sorting activity (Categorize and Standardize Cards)</td>
   </tr>
 
   <tr>
      <td>10/10</td>
-     <td>-Make a function to process and confirm payments with Paypal API <br>-The user knows whether a transaction/payment is made successfully or not via notification</td>
-     <td> Create a PayPal linking UI and notification if transaction is successful or not</td>
+     <td> Research on Firebase </td>
+     <td> Start on prototypes </td>
   </tr>
      
 
   <tr>
      <td>10/17</td>
-     <td>-Make a function that allows the users to set if a bill or expense is recurring or one-time only<br>-Also use Google Calendar API to allow users to check the bills and expenses on the date to be paid in a calendar-like format</td>
-     <td></td>
+     <td>Complete Firebase database model</td>
+     <td>Continue work on prototypes and class diagrams</td>
   </tr>
 
   <tr>
      <td>10/24</td>
-     <td>Calculator-like system needs to be created to split bills between roommates</td>
-     <td>Bill distribution between users under the same household</td>
+     <td>Create a route that links the database to the frontend </td>
+     <td>Set up login authentication for users to create a profile or login through Google API</td>
     
   </tr>
 
   <tr>
      <td>10/31</td>
-     <td>Google Calendar API needs to send out reminders to users that have outstanding bills</td>
-     <td>Reminder to pay outstanding bills for users</td>
+     <td>-Make a function to process and confirm payments with Paypal API <br>-The user knows whether a transaction/payment is made successfully or not via notification</td>
+     <td>Create a PayPal linking UI and notification if transaction is successful or not</td>
   </tr>
 
   <tr>
      <td>11/7</td>
-     <td></td>
+     <td>-Make a function that allows the users to set if a bill or expense is recurring or one-time only<br>-Also use Google Calendar API to allow users to check the bills and expenses on the date to be paid in a calendar-like format</td>
      <td></td>
   </tr>
 
   <tr>
      <td>11/14</td>
-     <td></td>
-     <td></td>
+     <td>Calculator-like system needs to be created to split bills between roommates</td>
+     <td>Bill distribution between users under the same household</td>
   </tr>
 
   <tr>
      <td>11/21</td>
-     <td></td>
-     <td></td>
+     <td>Google Calendar API needs to send out reminders to users that have outstanding bills</td>
+     <td>Reminder to pay outstanding bills for users</td>
   </tr>
 </table>
 
@@ -251,6 +251,14 @@ Then get approval from everyone </td>
 <p><b> 5.1 Use Case Diagram </b></p> 
 
 ![](https://cdn.discordapp.com/attachments/885674266274693165/890758724782809118/CSCI_150__Class_Diagram_.png)
+
+<p><b> 5.2 Class Diagram </b></p> 
+
+![](https://cdn.discordapp.com/attachments/885674266274693165/899689655950274610/ClassDiagram.png)
+
+<p><b> 5.3 Firebase Database Model </b></p> 
+
+![](https://cdn.discordapp.com/attachments/885674266274693165/899689684802883654/firebase_data-model.png)
 
 
 
