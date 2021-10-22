@@ -46,7 +46,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: Registers the user to be able to use the service and features within Rumii.</p>
 
 * <p><i>Dependency</i>: N/A </p>
-![](https://cdn.discordapp.com/attachments/885674266274693167/890688896696975370/Screen_Shot_2021-09-23_at_12.59.32_PM.png)
+![](https://media.discordapp.net/attachments/885674266274693167/900899499466174484/signup.PNG?width=1102&height=676)
 </p>
 
 <p><b>ID: UIR2 Questionnaire</b>
@@ -56,7 +56,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
 
 * <p><i>Dependency</i>: UIR1</p>
-![](https://cdn.discordapp.com/attachments/885674266274693167/890698297159843840/Screen_Shot_2021-09-23_at_1.36.55_PM.png)
+![](https://media.discordapp.net/attachments/885674266274693167/900899492667195392/Questionnaire.PNG?width=1095&height=676)
 </p>
 
 <p><b>ID: UIR3 Dashboard/Homepage</b>
@@ -66,7 +66,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: Users can view and access different functions of this webpage. </p>
 
 * <p><i>Dependancy</i>: UIR1,UIR2 </p>
-![](https://cdn.discordapp.com/attachments/885674266274693167/890466799898992640/home.PNG)
+![](https://media.discordapp.net/attachments/885674266274693167/900899485851484230/homepage.PNG?width=1118&height=676)
 </p>	
 
 	
@@ -77,9 +77,49 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: For the user to view their account and edit the questionnaire. </p>
 
 * <p><i>Dependency</i>: UIR3</p>
-![ProfilePage](https://media.discordapp.net/attachments/885674266274693167/894762995694051378/Screen_Shot_2021-10-04_at_6.48.08_PM.png?width=1238&height=676)
+![ProfilePage](https://media.discordapp.net/attachments/885674266274693167/900899490049957908/profile.PNG?width=1098&height=676)
 
 </p>
+
+<p><b>ID: UIR5 Set Reminders</b>
+
+* <p><i>Description</i>: This is a page where only household manager has permission to access to set reminder for the household members to make payment.</p>
+
+* <p><i>Rationale</i>: User that is household manager can use this function to remind their roommates to pay their portion of bills </p>
+
+* <p><i>Dependancy</i>: UIR3 </p>
+![](https://media.discordapp.net/attachments/885674266274693167/900899495800340540/reminder.PNG?width=1097&height=676)
+</p>	
+
+<p><b>ID: UIR6 Bills/Expenses Management</b>
+
+* <p><i>Description</i>: This is a page where household manager adjust or edit the bills or expenses of the household .</p>
+
+* <p><i>Rationale</i>: Household manager can adjust the amount or % of household members are paying.  </p>
+
+* <p><i>Dependancy</i>: UIR3 </p>
+![](https://media.discordapp.net/attachments/885674266274693167/900899381602041906/billmanagement.PNG?width=1097&height=676)
+</p>	
+
+<p><b>ID: UIR7 Make/Request Payment </b>
+
+* <p><i>Description</i>: This is a page where user make payment or request payment </p>
+
+* <p><i>Rationale</i>: This is a function where user pay or request money to another user </p>
+
+* <p><i>Dependancy</i>: UIR3 </p>
+![](https://media.discordapp.net/attachments/885674266274693167/900899488019939438/payment.PNG?width=1113&height=676)
+</p>	
+
+<p><b>ID: UIR8 Household Management </b>
+
+* <p><i>Description</i>: This page is only accessible by household manager to edit or remove household members </p>
+
+* <p><i>Rationale</i>: A page for household manager to view details or remove household members </p>
+
+* <p><i>Dependancy</i>: UIR3 </p>
+![](https://media.discordapp.net/attachments/885674266274693167/900899483544616980/hmanagement.PNG?width=1095&height=676)
+</p>	
 
 <i> <b> 3.2 Functional Requirements </b> </i>
 
@@ -250,7 +290,7 @@ Then get approval from everyone </td>
 
 <p><b> 5.1 Use Case Diagram </b></p> 
 
-![](https://cdn.discordapp.com/attachments/885674266274693165/890758724782809118/CSCI_150__Class_Diagram_.png)
+![](https://media.discordapp.net/attachments/885674266274693167/900979669610950657/Use_case_Diagram.png?width=720&height=676)
 
 <p><b> 5.2 Class Diagram </b></p> 
 
