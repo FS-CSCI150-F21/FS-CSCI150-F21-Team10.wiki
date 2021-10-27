@@ -127,7 +127,7 @@ The database will be made containing different bills. The database will save the
  
 <b> Household Database </b>  
 * <i> Description </i>: The database stores all of the data from the questionnaire. This data will include household size, type, number of rooms, and utilities that are to be billed for. The profile database will also include a sub-set of data on each rummi. Such as email adress, the unique percentage they pay towards different bills, and if they have the household moderator role or the rumii role. 
-* <p><i> Dependencies</i>: Firebase Server </p>
+* <p><i> Dependencies</i>: Firebase Server, FR5 </p>
 
 
  <p> <b> ID: FR2 </b> </p> 
@@ -135,7 +135,7 @@ The database will be made containing different bills. The database will save the
 
 * <i> Description </i>: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords.
 
-* <i>Dependencies </i>: Firebase Server   
+* <i>Dependencies </i>: Firebase Server. FR5   
 
 
 <p><b> ID: FR3 </b></p>
@@ -150,7 +150,7 @@ The database will be made containing different bills. The database will save the
 
 * <i> Description </i>: Creates a user profile through Google accounts API and will give Rumii access to the users Google Calendar. </small>
 
-* <i> Dependencies </i>: FR2 
+* <i> Dependencies </i>: FR9
 
 
 <p><b> ID: FR5 </b></p>
@@ -159,7 +159,7 @@ The database will be made containing different bills. The database will save the
 * <i> Description </i> : The questionnaire will be the initial user input that gathers the data
 to place in the database for further functionality, and also give the user a moderator role over the household </small> 
 
-* <i> Dependencies </i>: FR1 
+* <i> Dependencies </i>: FR9 
 
 
 <p><b> ID: FR6 </b></p>
@@ -167,7 +167,7 @@ to place in the database for further functionality, and also give the user a mod
 
 * <i> Description </i>: Splits each of the bills the household has by user defined percentages for each roommate. </small> 
 
-* <i> Dependencies</i>: FR1, FR2 </small>
+* <i> Dependencies</i>: FR1 </small>
 
 
 <p><b> ID: FR7 </b></p>
@@ -175,14 +175,14 @@ to place in the database for further functionality, and also give the user a mod
 
 * <i> Description </i>: Using the Google Calendar API in order to gain access and create a   google calendar with the other roommates in order to sync up bill dates  
 
-* <i>Dependencies</i>: FR3, FR4, FR5
+* <i>Dependencies</i>: FR6, FR4
 
  <p><b> ID: FR8 </b></p>
 <b> PayPal API </b> 
 
 * <i>Description</i>: Payments for bills through the Paypal API and confirming that the roommate has paid this bill to check it off the list for everyone to see. </small> 
 
-* <i>Dependencies</i>: FR2, FR3
+* <i>Dependencies</i>: FR6
 
 
 <p><b> ID: FR9 </b></p>
@@ -190,7 +190,7 @@ to place in the database for further functionality, and also give the user a mod
 
 * <i> Description </i>: The landing page after hitting the “Sign-up” button. This will request user input for first and last names, email address, and an account password.  
 
-* <i> Dependencies </i>: FR2
+* <i> Dependencies </i>: FR4
 
 <i> <b> 3.3 Non-Functional Requirements </b> </i>
 
