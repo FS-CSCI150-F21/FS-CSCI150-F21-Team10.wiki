@@ -146,7 +146,7 @@ The database will be made containing different bills. The database will save the
 
 
 <p><b> ID: FR4 </b></p>
-<b> User Sign-in Through Google API </b> 
+<b> User Sign-up Through Google API </b> 
 
 * <i> Description </i>: Creates a user profile through Google accounts API and will give Rumii access to the users Google Calendar. </small>
 
@@ -163,7 +163,7 @@ to place in the database for further functionality, and also give the user a mod
 
 
 <p><b> ID: FR6 </b></p>
-<b> Bill Distribution </b> 
+<b> Bills </b> 
 
 * <i> Description </i>: Splits each of the bills the household has by user defined percentages for each roommate. </small> 
 
@@ -178,7 +178,7 @@ to place in the database for further functionality, and also give the user a mod
 * <i>Dependencies</i>: FR3, FR4, FR5
 
  <p><b> ID: FR8 </b></p>
-<b> Processing and Confirming Payments </b> 
+<b> PayPal API </b> 
 
 * <i>Description</i>: Payments for bills through the Paypal API and confirming that the roommate has paid this bill to check it off the list for everyone to see. </small> 
 
