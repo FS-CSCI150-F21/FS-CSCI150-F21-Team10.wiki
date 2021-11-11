@@ -126,7 +126,7 @@ The database will be made containing different bills. The database will save the
 <p><b> ID: FR1 </b></p>
  
 <b> Household Database </b>  
-* <i> Description </i>: The database stores all of the data from the questionnaire. This data will include household size, type, number of rooms, and utilities that are to be billed for. The profile database will also include a sub-set of data on each rummi. Such as email adress, the unique percentage they pay towards different bills, and if they have the household moderator role or the rumii role. 
+* <i> Description </i>: The database stores all of the data from the questionnaire. This data will include household size, type, number of rooms, and utilities that are to be billed for. The database will also include an array holding the user ID's to refer to each Rumii. There will also be a sub-collection for bills to be laid out and include the amount, day that it is due, as well as an array whose index corresponds to the user ID array's.
 * <p><i> Dependencies</i>: Firebase Server, FR5 </p>
 
 
