@@ -300,6 +300,14 @@ Then get approval from everyone </td>
 
 ![](https://cdn.discordapp.com/attachments/885674266274693166/908432000724115516/unknown.png)
 
+<p><b> 5.4.1 Sequence Diagram - Registration </b></p> 
+
+![](https://cdn.discordapp.com/attachments/885674266274693167/908537687819046912/Lab_4_-_Sequence_Diagrams_-_Registration.png)
+
+<p><b> 5.4.2 Sequence Diagram - Questionnaire </b></p> 
+
+![](https://cdn.discordapp.com/attachments/885674266274693167/908537685050789888/Lab_4_-_Sequence_Diagrams_-_Questionnaire.png)
+
 
 
 
