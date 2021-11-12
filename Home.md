@@ -290,7 +290,7 @@ Then get approval from everyone </td>
 
 <p><b> 5.1 Use Case Diagram </b></p> 
 
-![](https://media.discordapp.net/attachments/885674266274693167/900979669610950657/Use_case_Diagram.png?width=720&height=676)
+![](https://cdn.discordapp.com/attachments/827666575489368097/908553020353179648/unknown.png)
 
 <p><b> 5.2 Class Diagram </b></p> 
 
