@@ -31,7 +31,7 @@ The client will be a web application that communicates with the database once lo
 
 <i> <b>  2.3 The Database </b> </i>  
 <p>
-The database will be made containing different bills. The database will save the bill configuration for the house or apartment based off of the questionnaire given in profile building. It will also save the home’s profile for inhabitants and be able to work with some API’s to send reminders and request payments. 
+The database will be made containing different bills. The database will save the bill configuration for the house or apartment based off of the questionnaire given during account registration. It will also save the home’s profile for inhabitants and be able to work with some API’s to send reminders and request payments. 
 </p>
 
 <hr> <h2> <strong> 3. Requirements </strong> </h2>
@@ -41,7 +41,7 @@ The database will be made containing different bills. The database will save the
  
 <p><b> ID: UIR1 Login </b> 
 
-* <p> <i>Description</i>: The user is prompted with a signup page where they can submit login information such as first name, last name, email, and passcode and also could login in through Google. This will be stored in the database.<small> </p>
+* <p> <i>Description</i>: The user is prompted with a signup page where they can submit login information such as username, email, phone, and passcode and also could login in through Google Login API. This user data will be stored in the database.<small> </p>
 
 * <p><i>Rationale</i>: Registers the user to be able to use the service and features within Rumii.</p>
 
@@ -51,7 +51,7 @@ The database will be made containing different bills. The database will save the
 
 <p><b>ID: UIR2 Questionnaire</b>
 
-* <p><i>Description</i>: Here the user will answer a group of questions to automatically create a profile for the home. The questions range from rental price, number of people in the home,  and expected utilities.</p>
+* <p><i>Description</i>: Here the user will answer a group of questions to automatically create a profile for the home. The questions range from rental price, number of people in the home, and expected utilities.</p>
 
 * <p><i>Rationale</i>: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
 
@@ -126,14 +126,14 @@ The database will be made containing different bills. The database will save the
 <p><b> ID: FR1 </b></p>
  
 <b> Household Database </b>  
-* <i> Description </i>: The database stores all of the data from the questionnaire. This data will include household size, type, number of rooms, and utilities that are to be billed for. The database will also include an array holding the user ID's to refer to each Rumii. There will also be a sub-collection for bills to be laid out and include the amount, day that it is due, as well as an array whose index corresponds to the user ID array's.
+* <i> Description </i>: The database stores information pertaining to the household from the questionnaire. This data will include household size, type, number of rooms, and utilities that are to be billed for. The database will also include an array holding the user ID's to refer to each Rumii. There will also be a sub-collection for bills to be laid out and include the amount, day that it is due, as well as an array whose index corresponds to the user ID array's.
 * <p><i> Dependencies</i>: Firebase Server, FR5 </p>
 
 
  <p> <b> ID: FR2 </b> </p> 
-<b> User Profile Database </b>
+<b> User Database </b>
 
-* <i> Description </i>: The database stores all of the data used on the signup page. This data will include first and last names, Gmail, and passwords.
+* <i> Description </i>: The database stores data pertaining to the user from the signup page or supplied by google login API. This data will include usernames, Gmail, phone, houseID, and salt/hash data.
 
 * <i>Dependencies </i>: Firebase Server. FR5   
 
@@ -141,7 +141,7 @@ The database will be made containing different bills. The database will save the
 <p><b> ID: FR3 </b></p>
 <b> User Profile </b> 
 
-* <i> Description </i>: The user profile will give the user access to the database which contains information like their household, bills, and payment information. 
+* <i> Description </i>: The user profile will give the user access to the database which contains information like their houseID, bills, and payment information. 
 * <i> Dependencies</i>: FR2 
 
 
@@ -157,7 +157,7 @@ The database will be made containing different bills. The database will save the
 <b> Questionnaire </b> 
 
 * <i> Description </i> : The questionnaire will be the initial user input that gathers the data
-to place in the database for further functionality, and also give the user a moderator role over the household </small> 
+to place in the database for further functionality, and also give the user a household manager role over the household </small> 
 
 * <i> Dependencies </i>: FR9 
 
@@ -173,7 +173,7 @@ to place in the database for further functionality, and also give the user a mod
 <p><b> ID: FR7 </b></p>
 <b> Google Calendar </b> 
 
-* <i> Description </i>: Using the Google Calendar API in order to gain access and create a   google calendar with the other roommates in order to sync up bill dates  
+* <i> Description </i>: Using the Google Calendar API in order to gain access and create a google calendar with the other roommates in order to sync bill dates  
 
 * <i>Dependencies</i>: FR6, FR4
 
