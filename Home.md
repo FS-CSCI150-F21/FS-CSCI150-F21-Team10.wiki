@@ -98,7 +98,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: Household manager can adjust the amount or % of household members are paying.  </p>
 
 * <p><i>Dependancy</i>: UIR3 </p>
-![](https://cdn.discordapp.com/attachments/885674266274693167/915805932347359253/Screen_Shot_2021-12-01_at_7.25.22_PM.png)
+![](https://media.discordapp.net/attachments/885674266274693167/900899381602041906/billmanagement.PNG?width=1097&height=676)
 </p>	
 
 <p><b>ID: UIR7 Make/Request Payment </b>
@@ -133,7 +133,7 @@ The database will be made containing different bills. The database will save the
  <p> <b> ID: FR2 </b> </p> 
 <b> User Database </b>
 
-* <i> Description </i>: The database stores data pertaining to the user from the signup page or supplied by google login API. This data will include usernames, Gmail, phone, houseID, and salt/hash data.
+* <i> Description </i>: The database stores data pertaining to the user from the signup page or supplied by google login API. This data will include usernames, Gmail, phone, household ID, User ID, and salt/hash data.
 
 * <i>Dependencies </i>: Firebase Server. FR5   
 
