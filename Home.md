@@ -87,7 +87,7 @@ The database will be made containing different bills. The database will save the
 
 * <p><i>Rationale</i>: User that is household manager can use this function to remind their roommates to pay their portion of bills </p>
 
-* <p><i>Dependancy</i>: UIR3 </p>
+* <p><i>Dependancy</i>: UIR8 </p>
 ![](https://cdn.discordapp.com/attachments/885674266274693167/900899495800340540/reminder.PNG)
 </p>	
 
