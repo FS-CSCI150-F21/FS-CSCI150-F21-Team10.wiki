@@ -294,7 +294,7 @@ Then get approval from everyone </td>
 
 <p><b> 5.2 Class Diagram </b></p> 
 
-![](https://cdn.discordapp.com/attachments/885674266274693163/915805921437974578/UML_Class_diagram_RUMII.jpeg)
+![](https://cdn.discordapp.com/attachments/885674266274693165/915868580816494653/UML_Class_diagram_RUMII_1.jpeg)
 
 <p><b> 5.3 Firebase Database Model </b></p> 
 
