@@ -298,7 +298,7 @@ Then get approval from everyone </td>
 
 <p><b> 5.3 Firebase Database Model </b></p> 
 
-![](https://cdn.discordapp.com/attachments/885674266274693166/908432000724115516/unknown.png)
+![](https://cdn.discordapp.com/attachments/827666575489368097/915755139606925342/unknown.png)
 
 <p><b> 5.4.1 Sequence Diagram - Registration </b></p> 
 
