@@ -56,7 +56,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
 
 * <p><i>Dependency</i>: UIR1</p>
-![](https://discord.com/channels/885674266274693160/885674266274693167/915795634513125438)
+![](https://cdn.discordapp.com/attachments/885674266274693167/900899492667195392/Questionnaire.PNG)
 </p>
 
 <p><b>ID: UIR3 Dashboard/Homepage</b>
@@ -66,7 +66,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: Users can view and access different functions of this webpage. </p>
 
 * <p><i>Dependancy</i>: UIR1,UIR2 </p>
-![](https://media.discordapp.net/attachments/885674266274693167/900899485851484230/homepage.PNG?width=1118&height=676)
+![](https://cdn.discordapp.com/attachments/885674266274693167/915795673696321556/Screen_Shot_2021-12-01_at_4.14.28_PM.png)
 </p>	
 
 	
@@ -77,7 +77,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: For the user to view their account and edit the questionnaire. </p>
 
 * <p><i>Dependency</i>: UIR3</p>
-![ProfilePage](https://media.discordapp.net/attachments/885674266274693167/900899490049957908/profile.PNG?width=1098&height=676)
+![ProfilePage](https://cdn.discordapp.com/attachments/885674266274693167/915795634425036810/Screen_Shot_2021-12-01_at_4.26.05_PM.png)
 
 </p>
 
