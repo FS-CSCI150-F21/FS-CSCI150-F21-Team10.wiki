@@ -306,7 +306,7 @@ Then get approval from everyone </td>
 
 <p><b> 5.4.2 Sequence Diagram - Questionnaire </b></p> 
 
-![](https://cdn.discordapp.com/attachments/885674266274693167/908537685050789888/Lab_4_-_Sequence_Diagrams_-_Questionnaire.png)
+![](https://cdn.discordapp.com/attachments/827666575489368097/915765288019034112/unknown.png)
 
 
 
