@@ -98,7 +98,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: Household manager can adjust the amount or % of household members are paying.  </p>
 
 * <p><i>Dependancy</i>: UIR3 </p>
-![](https://media.discordapp.net/attachments/885674266274693167/900899381602041906/billmanagement.PNG?width=1097&height=676)
+![](https://cdn.discordapp.com/attachments/885674266274693167/915805932347359253/Screen_Shot_2021-12-01_at_7.25.22_PM.png)
 </p>	
 
 <p><b>ID: UIR7 Make/Request Payment </b>
