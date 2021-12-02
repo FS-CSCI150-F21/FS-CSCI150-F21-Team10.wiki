@@ -56,7 +56,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: This will make the customization of the dashboard quicker and more efficient through not needing to manually input this information.</p>
 
 * <p><i>Dependency</i>: UIR1</p>
-![](https://media.discordapp.net/attachments/885674266274693167/900899492667195392/Questionnaire.PNG?width=1095&height=676)
+![](https://discord.com/channels/885674266274693160/885674266274693167/915795634513125438)
 </p>
 
 <p><b>ID: UIR3 Dashboard/Homepage</b>
@@ -88,7 +88,7 @@ The database will be made containing different bills. The database will save the
 * <p><i>Rationale</i>: User that is household manager can use this function to remind their roommates to pay their portion of bills </p>
 
 * <p><i>Dependancy</i>: UIR3 </p>
-![](https://media.discordapp.net/attachments/885674266274693167/900899495800340540/reminder.PNG?width=1097&height=676)
+![](https://discord.com/channels/885674266274693160/885674266274693167/915795673889267762)
 </p>	
 
 <p><b>ID: UIR6 Bills/Expenses Management</b>
